@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ecd29303-ae9b-4403-9701-03796ccb8eed",
+    "name": "asa",
+    "role": "student",
+    "gender": " fmale",
+    "age": 23
+  },
+  {
+    "id": "69142714-c79f-4bb0-bc00-c0b707b190e8",
+    "name": "asa",
+    "role": "student",
+    "gender": " female",
+    "age": 23
+  }
+]

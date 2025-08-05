@@ -1,0 +1,17 @@
+{
+  "name": "august-class",
+  "version": "1.0.0",
+  "main": "class01.js",
+  "scripts": {
+    "test": " node server1.js",
+    "dev": " nodemon server1.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "uuid": "^11.1.0"
+  },
+  "description": ""
+}
